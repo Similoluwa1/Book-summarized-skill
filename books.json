@@ -1,0 +1,92 @@
+[
+  {
+    "title": "Atomic Habits",
+    "author": "James Clear",
+    "category": "Self-Help",
+    "description": "An easy and proven way to build good habits and break bad ones."
+  },
+  {
+    "title": "The Psychology of Money",
+    "author": "Morgan Housel",
+    "category": "Finance",
+    "description": "Timeless lessons on wealth, greed, and happiness."
+  },
+  {
+    "title": "Deep Work",
+    "author": "Cal Newport",
+    "category": "Productivity",
+    "description": "Rules for focused success in a distracted world."
+  },
+  {
+    "title": "The 4-Hour Workweek",
+    "author": "Tim Ferriss",
+    "category": "Entrepreneurship",
+    "description": "Escape 9-5, live anywhere, and join the new rich."
+  },
+  {
+    "title": "Think and Grow Rich",
+    "author": "Napoleon Hill",
+    "category": "Finance",
+    "description": "The landmark bestseller now revised and updated for the 21st century."
+  },
+  {
+    "title": "The Lean Startup",
+    "author": "Eric Ries",
+    "category": "Entrepreneurship",
+    "description": "How today's entrepreneurs use continuous innovation to create radically successful businesses."
+  },
+  {
+    "title": "Sapiens",
+    "author": "Yuval Noah Harari",
+    "category": "History",
+    "description": "A brief history of humankind."
+  },
+  {
+    "title": "The Power of Now",
+    "author": "Eckhart Tolle",
+    "category": "Self-Help",
+    "description": "A guide to spiritual enlightenment and living in the present moment."
+  },
+  {
+    "title": "Zero to One",
+    "author": "Peter Thiel",
+    "category": "Entrepreneurship",
+    "description": "Notes on startups, or how to build the future."
+  },
+  {
+    "title": "Rich Dad Poor Dad",
+    "author": "Robert Kiyosaki",
+    "category": "Finance",
+    "description": "What the rich teach their kids about money that the poor and middle class do not."
+  },
+  {
+    "title": "The E-Myth Revisited",
+    "author": "Michael E. Gerber",
+    "category": "Entrepreneurship",
+    "description": "Why most small businesses don't work and what to do about it."
+  },
+  {
+    "title": "Thinking, Fast and Slow",
+    "author": "Daniel Kahneman",
+    "category": "Psychology",
+    "description": "A tour of the mind and explains the two systems that drive the way we think."
+  },
+  {
+    "title": "Start With Why",
+    "author": "Simon Sinek",
+    "category": "Leadership",
+    "description": "How great leaders inspire everyone to take action."
+  },
+  {
+    "title": "The Compound Effect",
+    "author": "Darren Hardy",
+    "category": "Self-Help",
+    "description": "Jumpstart your income, your life, your success."
+  },
+  {
+    "title": "Never Split the Difference",
+    "author": "Chris Voss",
+    "category": "Business",
+    "description": "Negotiating as if your life depended on it."
+  }
+]
